@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DAVID BOUTIQUE | Modern Editorial Luxury</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    Complimentary Express Delivery on Orders Above KES 15,000 &bull; Curated Luxury
+  </div>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <div class="nav-top-row">
+        <a href="#" class="brand">DAVID <span>BOUTIQUE</span></a>
+        <button type="button" id="menu-toggle-btn" class="menu-toggle-btn" aria-label="Toggle navigation" aria-expanded="false" aria-controls="category-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <nav class="nav-links" id="category-nav" aria-label="Collection categories">
+        <button type="button" class="nav-btn active" data-category="all">All Pieces</button>
+        <button type="button" class="nav-btn" data-category="tailoring">Men's Tailoring</button>
+        <button type="button" class="nav-btn" data-category="womens">Women's Wear</button>
+        <button type="button" class="nav-btn" data-category="footwear">Footwear</button>
+        <button type="button" class="nav-btn" data-category="accessories">Accessories</button>
+      </nav>
+
+      <div class="nav-actions">
+        <input type="text" id="search-input" class="search-input" placeholder="Search collection..." />
+        <button type="button" id="currency-toggle" class="pill-btn" title="Switch Currency">KES</button>
+        <button type="button" id="open-cart-btn" class="cart-trigger">
+          Bag (<span id="cart-count">0</span>)
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-content">
+      <p class="eyebrow">AUTUMN / WINTER COLLECTION</p>
+      <h1>Quiet Luxury, Tailored for Presence.</h1>
+      <p class="hero-sub">Architectural silhouettes, fine Italian wool, and handcrafted leather essentials curated for the modern wardrobe.</p>
+      <a href="#catalog" class="btn-primary">Explore Collection</a>
+    </div>
+  </section>
+
+  <!-- Catalog Section -->
+  <main id="catalog" class="container catalog-section">
+    <div class="catalog-toolbar">
+      <h2 id="catalog-title">All Curated Pieces</h2>
+      <div class="sort-wrap">
+        <label for="sort-select">Sort by:</label>
+        <select id="sort-select">
+          <option value="featured">Featured</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="product-grid" class="product-grid">
+      <!-- Rendered via app.js -->
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="brand footer-logo">DAVID <span>BOUTIQUE</span></a>
+        <p class="footer-desc">
+          Modern editorial luxury crafted for everyday poise. Tailored silhouettes, fine textiles, and express dispatch across Kenya.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Collections</h4>
+        <ul>
+          <li><a href="#catalog" data-quick-cat="tailoring">Men's Tailoring</a></li>
+          <li><a href="#catalog" data-quick-cat="womens">Women's Wear</a></li>
+          <li><a href="#catalog" data-quick-cat="footwear">Footwear</a></li>
+          <li><a href="#catalog" data-quick-cat="accessories">Accessories</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Client Care</h4>
+        <ul>
+          <li><a href="#catalog">Complimentary Delivery 15k+</a></li>
+          <li><a href="#checkout-modal">M-Pesa Express & Card</a></li>
+          <li><a href="https://wa.me/254700000000?text=Hello%20David%20Boutique%2C%20I%20need%20assistance%20with%20sizing%20or%20an%20order." target="_blank" rel="noopener noreferrer">Sizing & Styling Concierge</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Visit & Hours</h4>
+        <p class="footer-meta">Nairobi, Kenya</p>
+        <p class="footer-meta">Mon - Sat: 9:00 AM - 7:00 PM</p>
+        <p class="footer-meta">hello@davidboutique.co.ke</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>&copy; 2026 DAVID BOUTIQUE. All rights reserved.</span>
+        <span>Crafted with Editorial Precision</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    href="https://wa.me/254700000000?text=Hello%20David%20Boutique%2C%20I%27d%20like%20to%20inquire%20about%20a%20piece."
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat with David Boutique on WhatsApp"
+    title="Chat on WhatsApp"
+  >
+    <svg viewBox="0 0 32 32" width="24" height="24" aria-hidden="true">
+      <path fill="currentColor" d="M16 2C8.28 2 2 8.28 2 16c0 2.47.64 4.88 1.87 7.01L2 30l7.19-1.84A13.92 13.92 0 0 0 16 30c7.72 0 14-6.28 14-14S23.72 2 16 2zm0 25.67c-2.16 0-4.28-.58-6.13-1.68l-.44-.26-4.27 1.09 1.14-4.16-.29-.46A11.58 11.58 0 0 1 4.33 16C4.33 9.57 9.57 4.33 16 4.33S27.67 9.57 27.67 16 22.43 27.67 16 27.67zm6.36-8.68c-.35-.18-2.06-1.02-2.38-1.13-.32-.12-.55-.18-.78.18-.23.35-.9 1.13-1.1 1.36-.2.23-.41.26-.76.09-.35-.18-1.47-.54-2.8-1.73-1.04-.92-1.74-2.06-1.94-2.41-.2-.35-.02-.54.15-.71.16-.16.35-.41.52-.61.17-.2.23-.35.35-.58.12-.23.06-.44-.03-.61-.09-.18-.78-1.88-1.07-2.58-.28-.68-.57-.59-.78-.6h-.67c-.23 0-.61.09-.93.44-.32.35-1.22 1.19-1.22 2.9s1.25 3.36 1.42 3.59c.17.23 2.45 3.74 5.94 5.25.83.36 1.48.57 1.98.73.83.26 1.59.23 2.19.14.67-.1 2.06-.84 2.35-1.66.29-.81.29-1.51.2-1.66-.08-.15-.31-.23-.66-.41z"/>
+    </svg>
+    <span class="whatsapp-label">WhatsApp</span>
+  </a>
+
+  <!-- Slide-over Cart Drawer -->
+  <div id="cart-backdrop" class="backdrop hidden"></div>
+  <aside id="cart-drawer" class="cart-drawer" aria-hidden="true">
+    <div class="drawer-header">
+      <h3>Your Shopping Bag</h3>
+      <button id="close-cart-btn" class="icon-btn">&times;</button>
+    </div>
+
+    <div class="shipping-meter">
+      <p id="shipping-text">Add KES 15,000 for complimentary express delivery</p>
+      <div class="progress-track">
+        <div id="shipping-bar" class="progress-fill"></div>
+      </div>
+    </div>
+
+    <div id="cart-items" class="cart-items">
+      <!-- Cart items injected via app.js -->
+    </div>
+
+    <div class="drawer-footer">
+      <div class="subtotal-row">
+        <span>Subtotal</span>
+        <strong id="cart-subtotal">KES 0</strong>
+      </div>
+      <p class="tax-note">Taxes calculated at checkout.</p>
+      <button id="checkout-btn" class="btn-primary full-width">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Checkout Modal -->
+  <div id="checkout-modal" class="modal hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>Express Checkout</h3>
+        <button id="close-modal-btn" class="icon-btn">&times;</button>
+      </div>
+      <form id="checkout-form">
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" id="cust-name" required placeholder="e.g. David Kamau" />
+        </div>
+        <div class="form-group">
+          <label>Phone Number (M-Pesa / Delivery)</label>
+          <input type="tel" id="cust-phone" required placeholder="07XX XXX XXX" />
+        </div>
+        <div class="form-group">
+          <label>Delivery Address</label>
+          <input type="text" id="cust-address" required placeholder="Estate, Street, City" />
+        </div>
+        <div class="form-group">
+          <label>Payment Method</label>
+          <select id="payment-method">
+            <option value="mpesa">M-Pesa Express (STK Push)</option>
+            <option value="card">Credit / Debit Card</option>
+          </select>
+        </div>
+        <div class="modal-summary">
+          <span>Total Payable:</span>
+          <strong id="modal-total">KES 0</strong>
+        </div>
+        <button type="submit" class="btn-primary full-width">Confirm & Pay</button>
+      </form>
+      <div id="order-confirmation" class="order-confirmation hidden"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast"></div>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>

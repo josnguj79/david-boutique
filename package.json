@@ -1,0 +1,15 @@
+{
+  "name": "david-boutique",
+  "version": "1.0.0",
+  "description": "David Boutique storefront and Node/Express server with Turso/libSQL orders",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.14.0",
+    "dotenv": "^18.0.10",
+    "express": "^4.22.3",
+    "node-fetch": "^2.7.0"
+  }
+}
